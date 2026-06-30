@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sedima Express | Envíos de España a Colombia</title>
+    <meta name="description" content="Unimos familias, entregamos confianza. Envíos rápidos y seguros desde Madrid a toda Colombia.">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome para Íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Hoja de estilos -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Navegación -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <!-- Logo integrado -->
+                <img src="img/logo.png" alt="Logo Sedima Express" style="max-height: 60px; width: auto;">
+            </a>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#cotizar">Cotizar</a></li>
+                    <li><a href="#por-que">Por qué elegirnos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sección Inicio (Hero) -->
+    <!-- Sección Inicio (Hero) -->
+    <section id="inicio" class="hero">
+        <div class="container hero-content">
+            
+            <!-- Columna Izquierda: Textos y Botones -->
+            <div class="hero-text">
+                <h1>Enviamos lo que más quieres, de <span class="text-yellow">Madrid a Colombia</span></h1>
+                <p class="slogan">"Unimos familias, entregamos confianza."</p>
+                <p class="subtitle">Rápido, seguro y con atención personalizada.</p>
+                <div class="hero-buttons">
+                    <a href="#cotizar" class="btn btn-primary">Solicitar cotización</a>
+                    <a href="https://wa.me/34000000000" target="_blank" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> Chat por WhatsApp</a>
+                </div>
+            </div>
+
+            <!-- Columna Derecha: Animación Novedosa -->
+            <div class="hero-animation">
+                <div class="map-wrapper">
+                    <!-- Punto España -->
+                    <div class="location spain">
+                        <div class="pulse"></div>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span class="country-name">España</span>
+                        <img src="https://flagcdn.com/w40/es.png" alt="Bandera España" class="flag">
+                    </div>
+                    
+                    <!-- Punto Colombia -->
+                    <div class="location colombia">
+                        <div class="pulse"></div>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span class="country-name">Colombia</span>
+                        <img src="https://flagcdn.com/w40/co.png" alt="Bandera Colombia" class="flag">
+                    </div>
+
+                    <!-- Ruta de vuelo (Curva SVG) -->
+                    <svg class="flight-route" viewBox="0 0 500 300">
+                        <!-- Línea punteada de fondo -->
+                        <path d="M 420 80 Q 250 -50 80 220" fill="none" stroke="rgba(255, 255, 255, 0.1)" stroke-width="3" stroke-dasharray="8 8"/>
+                        <!-- Línea amarilla que se dibuja sola -->
+                        <path d="M 420 80 Q 250 -50 80 220" fill="none" stroke="var(--primary-yellow)" stroke-width="4" stroke-dasharray="600" stroke-dashoffset="600" class="route-progress"/>
+                    </svg>
+
+                    <!-- Avión animado -->
+                    <div class="plane-wrapper">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Sección Servicios -->
+    <section id="servicios" class="services section">
+        <div class="container">
+            <h2 class="section-title">Nuestros <span class="text-yellow">Servicios</span></h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-box-open service-icon"></i>
+                    <h3>Paquetes a Colombia</h3>
+                    <p>Enviamos tus paquetes con total seguridad y puntualidad a cualquier ciudad.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-file-alt service-icon"></i>
+                    <h3>Documentos Urgentes</h3>
+                    <p>Envíos rápidos y seguros de documentación importante.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-shopping-cart service-icon"></i>
+                    <h3>Compras Online</h3>
+                    <p>Compramos por ti en tiendas de España o recibimos tus compras para enviarlas.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-suitcase-rolling service-icon"></i>
+                    <h3>Maletas y Equipaje</h3>
+                    <p>Viaja ligero. Nosotros enviamos tu exceso de equipaje o maletas completas.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-truck service-icon"></i>
+                    <h3>Recogida a Domicilio</h3>
+                    <p>No te muevas de casa. Recogemos tus envíos directamente en tu puerta.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Cotización -->
+    <section id="cotizar" class="quote section bg-light">
+        <div class="container">
+            <h2 class="section-title">Cotiza tu <span class="text-yellow">Envío</span></h2>
+            <p class="text-center mb-4">Completa el formulario y te responderemos por WhatsApp al instante con el mejor precio.</p>
+            
+            <div class="form-container">
+                <form id="quote-form">
+                    <div class="form-group">
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text" id="nombre" required placeholder="Ej: Juan Pérez">
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono (con prefijo)</label>
+                        <input type="tel" id="telefono" required placeholder="Ej: +34 600 000 000">
+                    </div>
+                    <div class="form-group-row">
+                        <div class="form-group half">
+                            <label for="origen">Ciudad en España</label>
+                            <input type="text" id="origen" required placeholder="Ej: Madrid">
+                        </div>
+                        <div class="form-group half">
+                            <label for="destino">Ciudad en Colombia</label>
+                            <input type="text" id="destino" required placeholder="Ej: Bogotá">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="peso">Peso aproximado (kg)</label>
+                        <input type="number" id="peso" required placeholder="Ej: 15">
+                    </div>
+                    <div class="form-group">
+                        <label for="descripcion">Descripción del paquete</label>
+                        <textarea id="descripcion" rows="4" required placeholder="¿Qué vas a enviar? (Ropa, electrónica, documentos...)"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Enviar cotización por WhatsApp <i class="fab fa-whatsapp"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Por qué elegirnos -->
+    <section id="por-que" class="features section">
+        <div class="container">
+            <h2 class="section-title">¿Por qué elegir <span class="text-yellow">Sedima Express</span>?</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-headset feature-icon"></i>
+                    <h4>Atención Personalizada</h4>
+                    <p>Atención directa y humana por WhatsApp. Siempre sabrás con quién hablas.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-hand-holding-usd feature-icon"></i>
+                    <h4>Tarifas Competitivas</h4>
+                    <p>Precios justos y transparentes, sin sorpresas de última hora.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-map-marked-alt feature-icon"></i>
+                    <h4>Seguimiento de Envío</h4>
+                    <p>Te informamos del estado de tu paquete desde España hasta Colombia.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-shield-alt feature-icon"></i>
+                    <h4>Entrega Segura</h4>
+                    <p>Garantizamos el cuidado y la seguridad de tus pertenencias.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Opiniones -->
+    <section id="opiniones" class="testimonials section bg-light">
+        <div class="container">
+            <h2 class="section-title">Lo que dicen nuestros <span class="text-yellow">Clientes</span></h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Excelente servicio. Envié una maleta desde Madrid a Cali y llegó en perfecto estado y muy rápido. Muy recomendados."</p>
+                    <h5>- María Gómez</h5>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Me ayudaron con unas compras de ropa en tiendas de España y me las enviaron a Bogotá. Atención al cliente de 10."</p>
+                    <h5>- Carlos Ramírez</h5>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contacto -->
+    <footer id="contacto" class="footer">
+        <div class="container footer-container">
+            <div class="footer-info">
+                <h3><span class="text-white">SEDIMA</span> <span class="text-yellow">EXPRESS</span></h3>
+                <p>Unimos familias, entregamos confianza.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-contact">
+                <h4>Contacto</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Madrid, España (Atención virtual y recogidas)</p>
+                <p><i class="fas fa-envelope"></i> info@sedimaexpress.com</p>
+                <p><i class="fab fa-whatsapp"></i> +34 000 000 000</p>
+            </div>
+        </div>
+        
+        <!-- Enlaces legales integrados -->
+        <div class="footer-bottom">
+            <p>&copy; 2026 Sedima Express. Todos los derechos reservados.</p>
+            <div class="legal-links">
+                <a href="aviso-legal.html">Aviso Legal</a> | 
+                <a href="politica-privacidad.html">Política de Privacidad</a> | 
+                <a href="politica-cookies.html">Política de Cookies</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Banner de Cookies integrado -->
+    <div id="cookie-banner" class="cookie-banner">
+        <div class="cookie-content">
+            <p>Utilizamos cookies propias y de terceros para garantizar el correcto funcionamiento de la web, recopilar información estadística y mostrarte publicidad relacionada con tus preferencias. Puedes aceptar todas las cookies o configurar/rechazar su uso. <a href="politica-cookies.html">Leer Política de Cookies</a>.</p>
+            <div class="cookie-buttons">
+                <button id="accept-cookies" class="btn btn-primary btn-sm">Aceptar todas</button>
+                <button id="reject-cookies" class="btn btn-outline btn-sm">Rechazar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script de la página -->
+    <script src="js/app.js"></script>
+</body>
+</html>
